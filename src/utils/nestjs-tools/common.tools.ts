@@ -1,4 +1,5 @@
 import {
+  BadRequestException,
   Body,
   Catch,
   Controller,
@@ -8,12 +9,15 @@ import {
   Inject,
   Injectable,
   Module,
+  NotFoundException,
   Patch,
   Post,
   Put,
 } from "@nestjs/common";
 
 export default {
+  NotFoundException,
+  BadRequestException,
   Controller,
   Injectable,
   Module,

@@ -1,6 +1,9 @@
 // 全局模块
 import ConfigsModule from "@/configs/configs.module";
 import DatabaseModule from "@/database/database.module";
+import RedisModule from "@/shared/modules/redis/redis.module";
+import IThrottlerModule from "@/shared/modules/throttler.module";
+IThrottlerModule;
 
 // 系统模块
 import DictionaryModule from "./system/dictionary/dictionary.module";
@@ -23,6 +26,8 @@ import AuthModule from "./authentication/auth/auth.module";
 export default [
   ConfigsModule,
   DatabaseModule,
+  RedisModule,
+  IThrottlerModule,
 
   DictionaryModule,
   LogModule,
