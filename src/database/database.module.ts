@@ -28,7 +28,7 @@ export const SKY_ENROLL_SYSTEM_MONGODB = "mongodb-connect";
           username: nodeEnvConfig.NODE_DB_MYSQL_USERNAME,
           password: nodeEnvConfig.NODE_DB_MYSQL_PASSWORD,
           database: nodeEnvConfig.NODE_DB_MYSQL_DATABASE,
-          entities: [resolve(__dirname, "../../modules/**/*.entity{.ts,.js}")],
+          entities: [resolve(__dirname, "../modules/**/*.entity{.ts,.js}")],
           synchronize: nodeEnvConfig.NODE_ENV === SystemEnvEnum.DEVELOPMENT,
           logging: false,
           charset: nodeEnvConfig.NODE_DB_MYSQL_CHARSET,
@@ -53,4 +53,8 @@ export const SKY_ENROLL_SYSTEM_MONGODB = "mongodb-connect";
   providers: [DatabaseService, DatabaseRepository],
   exports: [DatabaseService, DatabaseRepository],
 })
-export default class DatabaseModule {}
+export default class DatabaseModule {
+  constructor() {}
+
+  async onModuleInit() {}
+}

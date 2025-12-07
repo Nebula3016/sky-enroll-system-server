@@ -1,6 +1,6 @@
 // 全局模块
 import ConfigsModule from "@/configs/configs.module";
-import DatabaseModule from "@/shared/database/database.module";
+import DatabaseModule from "@/database/database.module";
 
 // 系统模块
 import DictionaryModule from "./system/dictionary/dictionary.module";

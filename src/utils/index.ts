@@ -13,7 +13,10 @@ export { default as IoRedisTools } from "./third-party-tools/ioredis.tools";
 export { default as NodeForgeTools } from "./third-party-tools/node-forge.tools";
 export { default as RxjsTools } from "./third-party-tools/rxjs.tools";
 export { default as JsYamlTools } from "./third-party-tools/js-yaml.tools";
+export { default as TypeormTools } from "./third-party-tools/typeorm.tools";
 
 export { default as NodeFsTools } from "./node-module/fs.tools";
 export { default as NodePathTools } from "./node-module/path.tools";
 export { default as NodeUtilTools } from "./node-module/util.tools";
+
+export { default as UuidTools } from "./sky-enroll-tools/uuid/uuid.utils";

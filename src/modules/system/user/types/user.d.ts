@@ -1,4 +1,4 @@
-import { IGeneralShareMethodInterface, IGlobalShareModel } from "@/common/types/global-share";
+import { IGeneralShareMethodInterface, IGlobalShareModel } from "@/types/shared-types/global-share";
 
 /**
  * @interface IUserInfoJsonType

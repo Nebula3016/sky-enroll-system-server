@@ -1,4 +1,5 @@
 import type {
+  DataSource,
   DeepPartial,
   DeleteResult,
   EntityTarget,
@@ -7,9 +8,11 @@ import type {
   ObjectLiteral,
   Repository,
   UpdateResult,
+  DataSourceOptions,
 } from "typeorm";
 
 export {
+  DataSource,
   DeepPartial,
   DeleteResult,
   EntityTarget,
@@ -18,4 +21,5 @@ export {
   ObjectLiteral,
   Repository,
   UpdateResult,
+  DataSourceOptions,
 };

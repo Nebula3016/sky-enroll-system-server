@@ -5,7 +5,7 @@ import { generateUUIDOptionsV1Interface } from "./types/generate-random-numbers"
  * UuidUtils
  * @description uuid工具类库
  */
-export default class UuidUtils {
+class UuidUtils {
   constructor() {}
 
   /**
@@ -19,3 +19,5 @@ export default class UuidUtils {
     return generateRandomNumbersV1(length, options);
   }
 }
+
+export default { UuidUtils, generateRandomNumbersV1 };

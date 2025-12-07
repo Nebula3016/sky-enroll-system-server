@@ -13,6 +13,11 @@ const { Module, Global } = NestJsCommonTools;
     ConfigsProvider.getApplicationConfigProvider(),
     ConfigsProvider.getPlatformConfigProvider(),
   ],
-  exports: [ConfigsService],
+  exports: [
+    ConfigsService,
+    ConfigsProvider.getSystemConfigProvider(),
+    ConfigsProvider.getApplicationConfigProvider(),
+    ConfigsProvider.getPlatformConfigProvider(),
+  ],
 })
 export default class ConfigsModule {}

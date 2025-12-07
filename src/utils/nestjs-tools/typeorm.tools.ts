@@ -1,10 +1,14 @@
 import { InjectRepository, TypeOrmModule } from "@nestjs/typeorm";
-import { DeleteResult, Repository, UpdateResult } from "typeorm";
+import { DataSource, Entity, Column, DeleteResult, Repository, UpdateResult, PrimaryGeneratedColumn } from "typeorm";
 
 export default {
+  DataSource,
   TypeOrmModule,
   Repository,
   UpdateResult,
   DeleteResult,
+  Entity,
   InjectRepository,
+  PrimaryGeneratedColumn,
+  Column,
 };
