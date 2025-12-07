@@ -1,0 +1,43 @@
+{
+  "recommendations": [
+    // ESLint 和 Prettier 核心扩展
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    
+    // TypeScript 和 JavaScript 开发
+    "ms-vscode.vscode-typescript-next",
+    "bradlc.vscode-tailwindcss",
+    
+    // NestJS 开发
+    "nestjs.nestjs-snippets",
+    "ms-vscode.vscode-json",
+    
+    // Git 和版本控制
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    
+    // 代码质量和调试
+    "ms-vscode.vscode-jest",
+    "hbenl.vscode-test-explorer",
+    "ms-vscode.vscode-node-debug2",
+    
+    // 开发体验增强
+    "christian-kohler.path-intellisense",
+    "formulahendry.auto-rename-tag",
+    "ms-vscode.vscode-todo-highlight",
+    "aaron-bond.better-comments",
+    
+    // 文件和项目管理
+    "ms-vscode.vscode-file-watcher",
+    "alefragnani.project-manager",
+    
+    // 主题和图标（可选）
+    "pkief.material-icon-theme",
+    "zhuangtongfa.material-theme"
+  ],
+  "unwantedRecommendations": [
+    // 避免与配置冲突的扩展
+    "hookyqr.beautify",
+    "ms-vscode.vscode-typescript"
+  ]
+}

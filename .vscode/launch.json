@@ -1,0 +1,32 @@
+{
+  // 使用 IntelliSense 了解相关属性。
+  // 悬停以查看现有属性的描述。
+  // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.1.0",
+  "configurations": [
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "start:dev",
+      "command": "pnpm run start:dev"
+    },
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "start:test",
+      "command": "pnpm run start:test"
+    },
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "start:debug",
+      "command": "pnpm run start:debug"
+    },
+    {
+      "type": "node-terminal",
+      "request": "launch",
+      "name": "start:prod",
+      "command": "pnpm run start:prod"
+    }
+  ]
+}

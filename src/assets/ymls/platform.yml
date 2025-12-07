@@ -1,0 +1,30 @@
+# 平台配置（开发环境）
+
+
+platformConfig:
+  # 平台名称
+  name: "星陀螺仪OA协同办公综合服务平台"
+  # 平台版本号
+  version: 0.0.1
+  # 平台作者
+  author: "Nebula星宇"
+  # 平台官方网站
+  website: "https://nebula-oa.example.com"
+  # 平台许可证
+  license: "Apache-2.0"
+  # 平台版权信息
+  copyright: "Copyright © 2024-2025 Nebula星宇"
+  # 平台描述
+  description: "星陀螺仪OA协同办公综合服务平台"
+  # 平台联系邮箱
+  email: "contact@nebula-oa.example.com"
+  # 平台技术栈
+  techStack: "TypeScript, Hono, Sequelize"
+  # 平台环境
+  environment: "development"
+  # 平台API版本
+  apiVersion: "v1"
+  # 平台启动时间
+  startTime: "2024-01-01"
+  # 平台维护状态（true: 维护中, false: 正常运行）
+  maintenance: false

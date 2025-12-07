@@ -1,0 +1,20 @@
+# 应用配置（开发环境）
+
+applicationConfig:
+  # 接口访问前缀
+  prefix: /dev-api
+  # 应用版本
+  version: v0.0.1
+
+  # 认证配置
+  appAuthConf:
+    # 认证开关（true：开启认证；false：关闭认证）
+    enable: true
+    # 认证加密/解密开关（true：开启；false：关闭）
+    encrypt: false
+    # 认证标头以及标头信息
+    headers:
+      # 授权码认证标头信息
+      Nebula-Authorization-Code: nebula_1889004578979807930
+      # 平台系统码认证标头信息
+      Platform-System-Code: platform_1889004578979807930

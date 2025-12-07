@@ -1,0 +1,56 @@
+# 系统配置（开发环境）
+
+systemConfig:
+  # 身份认证相关配置
+  jwtAuthConfig:
+    # jwt身份鉴权开关（true：开启；false：关闭）
+    jwtAuthConf: true
+    # jwt加密密钥
+    jwtSecretKey: nebula666
+    # jwt过期时间（单位：秒）
+    jwtExpireTime: 86400
+
+  # 用户信息加密相关配置
+  userInfoConf:
+    # 用户信息加密/解密开关（true：开启；false：关闭）
+    enable: true
+    # 用户信息加密密钥
+    secretKey: nebula666
+    # 用户信息加密盐值
+    salt: 16
+    # 用户密码加密开关（true：开启；false：关闭）
+    passwordEncrypt: true
+
+  # 静态资源相关配置
+  staticConfig:
+    # 静态资源存储目录
+    directory: "static"
+    # 静态资源访问前缀
+    prefix: /static
+
+  # 系统日志相关配置
+  loggerConfig:
+    # 是否关闭日志存储（true：关闭，false：开启）
+    enable: false
+    # 默认日志级别
+    level: info
+    # 是否开启日志文件压缩
+    compress: true
+    # 服务器日志存储目录
+    directory: "logs"
+    # 日志信息分割符
+    separator: "\n"
+    # 单个日志文件最大小大（单位：kb）
+    maxSize: 6291456
+    # 日志文件夹存储日志文件的最大数量（单位：个）
+    maxFiles: 30
+    # 控制台输出的日志日期时间格式
+    dateFormat: "YYYY-MM-DD HH:mm:ss"
+    # 服务器日志分类
+    LogClassification:
+      { info: "/info", error: "/error", warn: "/warn", debug: "/debug", silly: "/silly", verbose: "/verbose" }
+
+  # Swagger配置
+  swaggerConfig:
+    # 是否启用Swagger
+    enable: true
